@@ -1,0 +1,33 @@
+{
+  "name": "playwright-typescript-project",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript project with Page Object Pattern and PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "db:migrate": "ts-node src/database/migrations/runMigrations.ts"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "testing",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "@types/pg": "^8.10.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  }
+}
